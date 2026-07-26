@@ -1,3 +1,3 @@
-# Arcwave Releases
+# submergent Releases
 
-Public release feed for Arcwave desktop updates.
+Public release feed for submergent desktop updates.
